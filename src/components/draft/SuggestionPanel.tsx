@@ -81,6 +81,7 @@ export function SuggestionPanel() {
       {isError && <Empty>Couldn’t reach the suggestion engine.</Empty>}
 
       <div className="flex min-h-0 flex-1 flex-col gap-1.5 overflow-y-auto">
+        {!data && !isError && openRole && <Empty>Analyzing draft…</Empty>}
         {data?.candidates.map((c, i) => (
           <SuggestionCard
             key={c.championKey}

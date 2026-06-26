@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { POSITION_LABELS } from "@/lib/types";
+import { useEffect, useState } from "react";
+import { POSITION_LABELS, POSITIONS, type Position } from "@/lib/types";
 import {
   useDraftStore,
   onClockTarget,
@@ -27,6 +27,28 @@ function sameTarget(a: Target | null, b: Target | null): boolean {
 export function DraftBoard() {
   const state = useDraftStore();
   const [editing, setEditing] = useState<Target | null>(null);
+
+  // Restore the last draft from localStorage after mount (avoids SSR mismatch).
+  useEffect(() => {
+    useDraftStore.persist.rehydrate();
+  }, []);
+
+  // Label our side's slots with the configured player names; clear the enemy side.
+  const advisingSide = state.advisingSide;
+  useEffect(() => {
+    fetch("/api/team")
+      .then((r) => r.json())
+      .then((team: { players?: { role: Position; gameName: string }[] }) => {
+        const ours: Partial<Record<Position, string | null>> = {};
+        for (const p of team.players ?? []) ours[p.role] = p.gameName;
+        const clear: Partial<Record<Position, string | null>> = {};
+        for (const r of POSITIONS) clear[r] = null;
+        const setNames = useDraftStore.getState().setPlayerNames;
+        setNames(advisingSide, ours);
+        setNames(advisingSide === "blue" ? "red" : "blue", clear);
+      })
+      .catch(() => {});
+  }, [advisingSide]);
 
   const onClock = onClockTarget(state);
   const effectiveRole = selectEffectiveRole(state);

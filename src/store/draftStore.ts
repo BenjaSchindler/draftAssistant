@@ -1,7 +1,15 @@
 import { create } from "zustand";
+import { createJSONStorage, persist } from "zustand/middleware";
 import type { Position, Side } from "@/lib/types";
 import { POSITIONS } from "@/lib/types";
 import { DRAFT_SEQUENCE, SEQUENCE_LENGTH } from "@/lib/draft-sequence";
+
+// Safe on the server (no localStorage there); the board rehydrates on mount.
+const noopStorage = {
+  getItem: () => null,
+  setItem: () => {},
+  removeItem: () => {},
+};
 
 export type Mode = "free" | "sequence";
 
@@ -46,7 +54,10 @@ export interface DraftState {
 
   undo: () => void;
   reset: () => void;
-  setPlayerNames: (side: Side, names: Partial<Record<Position, string>>) => void;
+  setPlayerNames: (
+    side: Side,
+    names: Partial<Record<Position, string | null>>,
+  ) => void;
 }
 
 function emptyPicks(): PickSlotState[] {
@@ -57,7 +68,9 @@ function emptyBans(): (string | null)[] {
   return Array.from({ length: BANS_PER_SIDE }, () => null);
 }
 
-export const useDraftStore = create<DraftState>((set, get) => ({
+export const useDraftStore = create<DraftState>()(
+  persist(
+    (set, get) => ({
   mode: "sequence",
   sequenceStep: 0,
   advisingSide: "blue",
@@ -189,11 +202,29 @@ export const useDraftStore = create<DraftState>((set, get) => ({
         ...s.picks,
         [side]: s.picks[side].map((p) => ({
           ...p,
-          playerName: names[p.role] ?? p.playerName ?? null,
+          playerName:
+            p.role in names ? (names[p.role] ?? null) : (p.playerName ?? null),
         })),
       },
     })),
-}));
+    }),
+    {
+      name: "lol-draft-board",
+      storage: createJSONStorage(() =>
+        typeof window !== "undefined" ? window.localStorage : noopStorage,
+      ),
+      partialize: (s) => ({
+        mode: s.mode,
+        advisingSide: s.advisingSide,
+        picks: s.picks,
+        bans: s.bans,
+        sequenceStep: s.sequenceStep,
+        activeRole: s.activeRole,
+      }),
+      skipHydration: true,
+    },
+  ),
+);
 
 // ---- Pure selectors (call with the store state) ----
 
