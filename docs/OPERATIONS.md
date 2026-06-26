@@ -79,8 +79,18 @@ why a champion is ranked where it is.
 - **Never** commit `.env.local` (it's gitignored). The Riot key is read only on the
   server.
 
-## What's not here yet (M5)
+## Possible future work
 
-The `/meta` browser screen (tier lists + matchup tables), plus polish: keyboard
-shortcuts, responsive/phone layout, persisted last draft, loading skeletons, and an
-in-app "Riot key expired" prompt.
+The current build (M0–M5) is complete: draft board, meta data layer, scoring
+engine, champion pools, and the `/meta` browser. Natural next steps if you want
+them:
+
+- **Desktop auto-sync** — an Electron/Tauri companion that reads the live League
+  client (LCU API) during champ select, so bans/picks fill in automatically instead
+  of by hand (the one thing a pure website can't do).
+- **Richer matchup data** — OP.GG's analysis gives ~3 strong + 3 weak counters per
+  champion; a deeper source (or your own Match-V5 aggregation) would broaden it.
+- **Deep pools by default** — schedule `build:pools --deep` so personal win rates
+  are always fresh.
+- **Further UI polish** — keyboard-only drafting, a dedicated phone layout (Board /
+  Suggestions tabs), and an in-app "Riot key expired" prompt.

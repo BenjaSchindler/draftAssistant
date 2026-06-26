@@ -92,7 +92,7 @@ Then:
   pools**. Optionally run `npm run build:pools -- --deep` for real win rates.
 - **`/draft`** — the live draft board. Pick "We are Blue/Red", fill bans + picks,
   read the suggestions.
-- **`/meta`** — (M5) tier lists and matchup tables.
+- **`/meta`** — tier lists per lane + champion matchup/synergy detail.
 
 ---
 
