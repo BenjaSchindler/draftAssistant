@@ -1,4 +1,5 @@
-import type { AttributeTable, MetaSnapshot } from "@/lib/types";
+import type { AttributeTable, MetaSnapshot, Position } from "@/lib/types";
+import { laneKey } from "@/lib/types";
 import type {
   DraftInput,
   ScoredCandidate,
@@ -34,7 +35,14 @@ export function suggest(
 
   let candidates: number[];
   if (input.pool && input.pool.length) {
-    candidates = input.pool.filter((k) => !used.has(k));
+    // Restrict the player's (global) pool to champions playable at the open role.
+    const roleFiltered = input.pool.filter(
+      (k) => !used.has(k) && playableAt(k, input.openRole, snap, attrs),
+    );
+    candidates =
+      roleFiltered.length > 0
+        ? roleFiltered
+        : input.pool.filter((k) => !used.has(k)); // fallback if positions unknown
   } else if (snap) {
     candidates = Object.values(snap.laneMeta)
       .filter((e) => e.position === input.openRole)
@@ -101,6 +109,17 @@ export function suggest(
     patch: snap?.patch ?? null,
     degraded: !snap,
   };
+}
+
+function playableAt(
+  key: number,
+  role: Position,
+  snap: MetaSnapshot | null,
+  attrs: AttributeTable,
+): boolean {
+  if (snap?.laneMeta[laneKey(key, role)]) return true;
+  const a = attrs[String(key)];
+  return !!a && a.positions.includes(role);
 }
 
 function buildReasons(
