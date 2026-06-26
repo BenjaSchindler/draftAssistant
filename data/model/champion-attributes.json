@@ -1,0 +1,4083 @@
+{
+ "1": {
+  "championKey": 1,
+  "id": "Annie",
+  "name": "Annie",
+  "subclass": "Burst",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "2": {
+  "championKey": 2,
+  "id": "Olaf",
+  "name": "Olaf",
+  "subclass": "Diver",
+  "positions": [
+   "TOP",
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "3": {
+  "championKey": 3,
+  "id": "Galio",
+  "name": "Galio",
+  "subclass": "Warden",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "4": {
+  "championKey": 4,
+  "id": "TwistedFate",
+  "name": "Twisted Fate",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "5": {
+  "championKey": 5,
+  "id": "XinZhao",
+  "name": "Xin Zhao",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "6": {
+  "championKey": 6,
+  "id": "Urgot",
+  "name": "Urgot",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "7": {
+  "championKey": 7,
+  "id": "Leblanc",
+  "name": "LeBlanc",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "8": {
+  "championKey": 8,
+  "id": "Vladimir",
+  "name": "Vladimir",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID",
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "9": {
+  "championKey": 9,
+  "id": "Fiddlesticks",
+  "name": "Fiddlesticks",
+  "subclass": "Catcher",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "10": {
+  "championKey": 10,
+  "id": "Kayle",
+  "name": "Kayle",
+  "subclass": "Marksman",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "11": {
+  "championKey": 11,
+  "id": "MasterYi",
+  "name": "Master Yi",
+  "subclass": "Skirmisher",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "12": {
+  "championKey": 12,
+  "id": "Alistar",
+  "name": "Alistar",
+  "subclass": "Vanguard",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "13": {
+  "championKey": 13,
+  "id": "Ryze",
+  "name": "Ryze",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "14": {
+  "championKey": 14,
+  "id": "Sion",
+  "name": "Sion",
+  "subclass": "Vanguard",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "15": {
+  "championKey": 15,
+  "id": "Sivir",
+  "name": "Sivir",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "16": {
+  "championKey": 16,
+  "id": "Soraka",
+  "name": "Soraka",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "17": {
+  "championKey": 17,
+  "id": "Teemo",
+  "name": "Teemo",
+  "subclass": "Marksman",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "18": {
+  "championKey": 18,
+  "id": "Tristana",
+  "name": "Tristana",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "19": {
+  "championKey": 19,
+  "id": "Warwick",
+  "name": "Warwick",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "20": {
+  "championKey": 20,
+  "id": "Nunu",
+  "name": "Nunu & Willump",
+  "subclass": "Vanguard",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "21": {
+  "championKey": 21,
+  "id": "MissFortune",
+  "name": "Miss Fortune",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "22": {
+  "championKey": 22,
+  "id": "Ashe",
+  "name": "Ashe",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC",
+   "SUPPORT"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "23": {
+  "championKey": 23,
+  "id": "Tryndamere",
+  "name": "Tryndamere",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "24": {
+  "championKey": 24,
+  "id": "Jax",
+  "name": "Jax",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP",
+   "JUNGLE"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "25": {
+  "championKey": 25,
+  "id": "Morgana",
+  "name": "Morgana",
+  "subclass": "Catcher",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "26": {
+  "championKey": 26,
+  "id": "Zilean",
+  "name": "Zilean",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "27": {
+  "championKey": 27,
+  "id": "Singed",
+  "name": "Singed",
+  "subclass": "Battlemage",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "28": {
+  "championKey": 28,
+  "id": "Evelynn",
+  "name": "Evelynn",
+  "subclass": "Assassin",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "29": {
+  "championKey": 29,
+  "id": "Twitch",
+  "name": "Twitch",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC",
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "30": {
+  "championKey": 30,
+  "id": "Karthus",
+  "name": "Karthus",
+  "subclass": "Battlemage",
+  "positions": [
+   "JUNGLE",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "31": {
+  "championKey": 31,
+  "id": "Chogath",
+  "name": "Cho'Gath",
+  "subclass": "Battlemage",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "32": {
+  "championKey": 32,
+  "id": "Amumu",
+  "name": "Amumu",
+  "subclass": "Vanguard",
+  "positions": [
+   "JUNGLE",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "33": {
+  "championKey": 33,
+  "id": "Rammus",
+  "name": "Rammus",
+  "subclass": "Vanguard",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "34": {
+  "championKey": 34,
+  "id": "Anivia",
+  "name": "Anivia",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "35": {
+  "championKey": 35,
+  "id": "Shaco",
+  "name": "Shaco",
+  "subclass": "Assassin",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "36": {
+  "championKey": 36,
+  "id": "DrMundo",
+  "name": "Dr. Mundo",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "37": {
+  "championKey": 37,
+  "id": "Sona",
+  "name": "Sona",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "38": {
+  "championKey": 38,
+  "id": "Kassadin",
+  "name": "Kassadin",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "39": {
+  "championKey": 39,
+  "id": "Irelia",
+  "name": "Irelia",
+  "subclass": "Diver",
+  "positions": [
+   "TOP",
+   "MID"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "40": {
+  "championKey": 40,
+  "id": "Janna",
+  "name": "Janna",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "41": {
+  "championKey": 41,
+  "id": "Gangplank",
+  "name": "Gangplank",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "42": {
+  "championKey": 42,
+  "id": "Corki",
+  "name": "Corki",
+  "subclass": "Marksman",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "43": {
+  "championKey": 43,
+  "id": "Karma",
+  "name": "Karma",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "44": {
+  "championKey": 44,
+  "id": "Taric",
+  "name": "Taric",
+  "subclass": "Warden",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "45": {
+  "championKey": 45,
+  "id": "Veigar",
+  "name": "Veigar",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "48": {
+  "championKey": 48,
+  "id": "Trundle",
+  "name": "Trundle",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP",
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "50": {
+  "championKey": 50,
+  "id": "Swain",
+  "name": "Swain",
+  "subclass": "Battlemage",
+  "positions": [
+   "SUPPORT",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "51": {
+  "championKey": 51,
+  "id": "Caitlyn",
+  "name": "Caitlyn",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "53": {
+  "championKey": 53,
+  "id": "Blitzcrank",
+  "name": "Blitzcrank",
+  "subclass": "Catcher",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "54": {
+  "championKey": 54,
+  "id": "Malphite",
+  "name": "Malphite",
+  "subclass": "Vanguard",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "55": {
+  "championKey": 55,
+  "id": "Katarina",
+  "name": "Katarina",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "56": {
+  "championKey": 56,
+  "id": "Nocturne",
+  "name": "Nocturne",
+  "subclass": "Assassin",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "57": {
+  "championKey": 57,
+  "id": "Maokai",
+  "name": "Maokai",
+  "subclass": "Vanguard",
+  "positions": [
+   "SUPPORT",
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "58": {
+  "championKey": 58,
+  "id": "Renekton",
+  "name": "Renekton",
+  "subclass": "Diver",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "59": {
+  "championKey": 59,
+  "id": "JarvanIV",
+  "name": "Jarvan IV",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "60": {
+  "championKey": 60,
+  "id": "Elise",
+  "name": "Elise",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "61": {
+  "championKey": 61,
+  "id": "Orianna",
+  "name": "Orianna",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "62": {
+  "championKey": 62,
+  "id": "MonkeyKing",
+  "name": "Wukong",
+  "subclass": "Diver",
+  "positions": [
+   "TOP",
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "63": {
+  "championKey": 63,
+  "id": "Brand",
+  "name": "Brand",
+  "subclass": "Burst",
+  "positions": [
+   "SUPPORT",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "64": {
+  "championKey": 64,
+  "id": "LeeSin",
+  "name": "Lee Sin",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "67": {
+  "championKey": 67,
+  "id": "Vayne",
+  "name": "Vayne",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC",
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "68": {
+  "championKey": 68,
+  "id": "Rumble",
+  "name": "Rumble",
+  "subclass": "Battlemage",
+  "positions": [
+   "TOP",
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "69": {
+  "championKey": 69,
+  "id": "Cassiopeia",
+  "name": "Cassiopeia",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "72": {
+  "championKey": 72,
+  "id": "Skarner",
+  "name": "Skarner",
+  "subclass": "Vanguard",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "74": {
+  "championKey": 74,
+  "id": "Heimerdinger",
+  "name": "Heimerdinger",
+  "subclass": "Artillery",
+  "positions": [
+   "TOP",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "75": {
+  "championKey": 75,
+  "id": "Nasus",
+  "name": "Nasus",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "76": {
+  "championKey": 76,
+  "id": "Nidalee",
+  "name": "Nidalee",
+  "subclass": "Artillery",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "77": {
+  "championKey": 77,
+  "id": "Udyr",
+  "name": "Udyr",
+  "subclass": "Juggernaut",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "78": {
+  "championKey": 78,
+  "id": "Poppy",
+  "name": "Poppy",
+  "subclass": "Warden",
+  "positions": [
+   "TOP",
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "79": {
+  "championKey": 79,
+  "id": "Gragas",
+  "name": "Gragas",
+  "subclass": "Vanguard",
+  "positions": [
+   "JUNGLE",
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "80": {
+  "championKey": 80,
+  "id": "Pantheon",
+  "name": "Pantheon",
+  "subclass": "Diver",
+  "positions": [
+   "SUPPORT",
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "81": {
+  "championKey": 81,
+  "id": "Ezreal",
+  "name": "Ezreal",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "82": {
+  "championKey": 82,
+  "id": "Mordekaiser",
+  "name": "Mordekaiser",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "83": {
+  "championKey": 83,
+  "id": "Yorick",
+  "name": "Yorick",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "84": {
+  "championKey": 84,
+  "id": "Akali",
+  "name": "Akali",
+  "subclass": "Assassin",
+  "positions": [
+   "MID",
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "85": {
+  "championKey": 85,
+  "id": "Kennen",
+  "name": "Kennen",
+  "subclass": "Burst",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "86": {
+  "championKey": 86,
+  "id": "Garen",
+  "name": "Garen",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "89": {
+  "championKey": 89,
+  "id": "Leona",
+  "name": "Leona",
+  "subclass": "Vanguard",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "90": {
+  "championKey": 90,
+  "id": "Malzahar",
+  "name": "Malzahar",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "91": {
+  "championKey": 91,
+  "id": "Talon",
+  "name": "Talon",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "92": {
+  "championKey": 92,
+  "id": "Riven",
+  "name": "Riven",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "96": {
+  "championKey": 96,
+  "id": "KogMaw",
+  "name": "Kog'Maw",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "98": {
+  "championKey": 98,
+  "id": "Shen",
+  "name": "Shen",
+  "subclass": "Warden",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "99": {
+  "championKey": 99,
+  "id": "Lux",
+  "name": "Lux",
+  "subclass": "Burst",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "101": {
+  "championKey": 101,
+  "id": "Xerath",
+  "name": "Xerath",
+  "subclass": "Artillery",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "102": {
+  "championKey": 102,
+  "id": "Shyvana",
+  "name": "Shyvana",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "103": {
+  "championKey": 103,
+  "id": "Ahri",
+  "name": "Ahri",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "104": {
+  "championKey": 104,
+  "id": "Graves",
+  "name": "Graves",
+  "subclass": "Marksman",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "105": {
+  "championKey": 105,
+  "id": "Fizz",
+  "name": "Fizz",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "106": {
+  "championKey": 106,
+  "id": "Volibear",
+  "name": "Volibear",
+  "subclass": "Juggernaut",
+  "positions": [
+   "JUNGLE",
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "107": {
+  "championKey": 107,
+  "id": "Rengar",
+  "name": "Rengar",
+  "subclass": "Assassin",
+  "positions": [
+   "JUNGLE",
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "110": {
+  "championKey": 110,
+  "id": "Varus",
+  "name": "Varus",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "111": {
+  "championKey": 111,
+  "id": "Nautilus",
+  "name": "Nautilus",
+  "subclass": "Vanguard",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "112": {
+  "championKey": 112,
+  "id": "Viktor",
+  "name": "Viktor",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "113": {
+  "championKey": 113,
+  "id": "Sejuani",
+  "name": "Sejuani",
+  "subclass": "Vanguard",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "114": {
+  "championKey": 114,
+  "id": "Fiora",
+  "name": "Fiora",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "115": {
+  "championKey": 115,
+  "id": "Ziggs",
+  "name": "Ziggs",
+  "subclass": "Artillery",
+  "positions": [
+   "MID",
+   "ADC"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "117": {
+  "championKey": 117,
+  "id": "Lulu",
+  "name": "Lulu",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "119": {
+  "championKey": 119,
+  "id": "Draven",
+  "name": "Draven",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "120": {
+  "championKey": 120,
+  "id": "Hecarim",
+  "name": "Hecarim",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "121": {
+  "championKey": 121,
+  "id": "Khazix",
+  "name": "Kha'Zix",
+  "subclass": "Assassin",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "122": {
+  "championKey": 122,
+  "id": "Darius",
+  "name": "Darius",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "126": {
+  "championKey": 126,
+  "id": "Jayce",
+  "name": "Jayce",
+  "subclass": "Artillery",
+  "positions": [
+   "TOP",
+   "MID"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "127": {
+  "championKey": 127,
+  "id": "Lissandra",
+  "name": "Lissandra",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "131": {
+  "championKey": 131,
+  "id": "Diana",
+  "name": "Diana",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "133": {
+  "championKey": 133,
+  "id": "Quinn",
+  "name": "Quinn",
+  "subclass": "Marksman",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "134": {
+  "championKey": 134,
+  "id": "Syndra",
+  "name": "Syndra",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "136": {
+  "championKey": 136,
+  "id": "AurelionSol",
+  "name": "Aurelion Sol",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "141": {
+  "championKey": 141,
+  "id": "Kayn",
+  "name": "Kayn",
+  "subclass": "Skirmisher",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "142": {
+  "championKey": 142,
+  "id": "Zoe",
+  "name": "Zoe",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "143": {
+  "championKey": 143,
+  "id": "Zyra",
+  "name": "Zyra",
+  "subclass": "Catcher",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "145": {
+  "championKey": 145,
+  "id": "Kaisa",
+  "name": "Kai'Sa",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "147": {
+  "championKey": 147,
+  "id": "Seraphine",
+  "name": "Seraphine",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "150": {
+  "championKey": 150,
+  "id": "Gnar",
+  "name": "Gnar",
+  "subclass": "Vanguard",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "154": {
+  "championKey": 154,
+  "id": "Zac",
+  "name": "Zac",
+  "subclass": "Vanguard",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "157": {
+  "championKey": 157,
+  "id": "Yasuo",
+  "name": "Yasuo",
+  "subclass": "Skirmisher",
+  "positions": [
+   "MID",
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "161": {
+  "championKey": 161,
+  "id": "Velkoz",
+  "name": "Vel'Koz",
+  "subclass": "Artillery",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "163": {
+  "championKey": 163,
+  "id": "Taliyah",
+  "name": "Taliyah",
+  "subclass": "Battlemage",
+  "positions": [
+   "JUNGLE",
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "164": {
+  "championKey": 164,
+  "id": "Camille",
+  "name": "Camille",
+  "subclass": "Diver",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "166": {
+  "championKey": 166,
+  "id": "Akshan",
+  "name": "Akshan",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "200": {
+  "championKey": 200,
+  "id": "Belveth",
+  "name": "Bel'Veth",
+  "subclass": "Skirmisher",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "201": {
+  "championKey": 201,
+  "id": "Braum",
+  "name": "Braum",
+  "subclass": "Warden",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "202": {
+  "championKey": 202,
+  "id": "Jhin",
+  "name": "Jhin",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "203": {
+  "championKey": 203,
+  "id": "Kindred",
+  "name": "Kindred",
+  "subclass": "Marksman",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "221": {
+  "championKey": 221,
+  "id": "Zeri",
+  "name": "Zeri",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "222": {
+  "championKey": 222,
+  "id": "Jinx",
+  "name": "Jinx",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "223": {
+  "championKey": 223,
+  "id": "TahmKench",
+  "name": "Tahm Kench",
+  "subclass": "Warden",
+  "positions": [
+   "SUPPORT",
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "233": {
+  "championKey": 233,
+  "id": "Briar",
+  "name": "Briar",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "234": {
+  "championKey": 234,
+  "id": "Viego",
+  "name": "Viego",
+  "subclass": "Skirmisher",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "235": {
+  "championKey": 235,
+  "id": "Senna",
+  "name": "Senna",
+  "subclass": "Marksman",
+  "positions": [
+   "SUPPORT",
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "236": {
+  "championKey": 236,
+  "id": "Lucian",
+  "name": "Lucian",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "238": {
+  "championKey": 238,
+  "id": "Zed",
+  "name": "Zed",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "240": {
+  "championKey": 240,
+  "id": "Kled",
+  "name": "Kled",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "245": {
+  "championKey": 245,
+  "id": "Ekko",
+  "name": "Ekko",
+  "subclass": "Assassin",
+  "positions": [
+   "MID",
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "246": {
+  "championKey": 246,
+  "id": "Qiyana",
+  "name": "Qiyana",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "254": {
+  "championKey": 254,
+  "id": "Vi",
+  "name": "Vi",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "266": {
+  "championKey": 266,
+  "id": "Aatrox",
+  "name": "Aatrox",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "267": {
+  "championKey": 267,
+  "id": "Nami",
+  "name": "Nami",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "268": {
+  "championKey": 268,
+  "id": "Azir",
+  "name": "Azir",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "350": {
+  "championKey": 350,
+  "id": "Yuumi",
+  "name": "Yuumi",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "360": {
+  "championKey": 360,
+  "id": "Samira",
+  "name": "Samira",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "412": {
+  "championKey": 412,
+  "id": "Thresh",
+  "name": "Thresh",
+  "subclass": "Catcher",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "420": {
+  "championKey": 420,
+  "id": "Illaoi",
+  "name": "Illaoi",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "421": {
+  "championKey": 421,
+  "id": "RekSai",
+  "name": "Rek'Sai",
+  "subclass": "Diver",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "427": {
+  "championKey": 427,
+  "id": "Ivern",
+  "name": "Ivern",
+  "subclass": "Catcher",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "429": {
+  "championKey": 429,
+  "id": "Kalista",
+  "name": "Kalista",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "432": {
+  "championKey": 432,
+  "id": "Bard",
+  "name": "Bard",
+  "subclass": "Catcher",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "497": {
+  "championKey": 497,
+  "id": "Rakan",
+  "name": "Rakan",
+  "subclass": "Catcher",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "498": {
+  "championKey": 498,
+  "id": "Xayah",
+  "name": "Xayah",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "516": {
+  "championKey": 516,
+  "id": "Ornn",
+  "name": "Ornn",
+  "subclass": "Vanguard",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "517": {
+  "championKey": 517,
+  "id": "Sylas",
+  "name": "Sylas",
+  "subclass": "Battlemage",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE",
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "518": {
+  "championKey": 518,
+  "id": "Neeko",
+  "name": "Neeko",
+  "subclass": "Burst",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "523": {
+  "championKey": 523,
+  "id": "Aphelios",
+  "name": "Aphelios",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "526": {
+  "championKey": 526,
+  "id": "Rell",
+  "name": "Rell",
+  "subclass": "Vanguard",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "ENGAGE"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "555": {
+  "championKey": 555,
+  "id": "Pyke",
+  "name": "Pyke",
+  "subclass": "Catcher",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "CATCH"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 2
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "711": {
+  "championKey": 711,
+  "id": "Vex",
+  "name": "Vex",
+  "subclass": "Burst",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "777": {
+  "championKey": 777,
+  "id": "Yone",
+  "name": "Yone",
+  "subclass": "Skirmisher",
+  "positions": [
+   "MID",
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "799": {
+  "championKey": 799,
+  "id": "Ambessa",
+  "name": "Ambessa",
+  "subclass": "Diver",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": true,
+  "isPeel": false
+ },
+ "800": {
+  "championKey": 800,
+  "id": "Mel",
+  "name": "Mel",
+  "subclass": "Artillery",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "804": {
+  "championKey": 804,
+  "id": "Yunara",
+  "name": "Yunara",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "805": {
+  "championKey": 805,
+  "id": "Locke",
+  "name": "Locke",
+  "subclass": "Assassin",
+  "positions": [
+   "MID"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "875": {
+  "championKey": 875,
+  "id": "Sett",
+  "name": "Sett",
+  "subclass": "Juggernaut",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "PEEL",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "876": {
+  "championKey": 876,
+  "id": "Lillia",
+  "name": "Lillia",
+  "subclass": "Skirmisher",
+  "positions": [
+   "JUNGLE"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "887": {
+  "championKey": 887,
+  "id": "Gwen",
+  "name": "Gwen",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "888": {
+  "championKey": 888,
+  "id": "Renata",
+  "name": "Renata Glasc",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "893": {
+  "championKey": 893,
+  "id": "Aurora",
+  "name": "Aurora",
+  "subclass": "Burst",
+  "positions": [
+   "MID",
+   "TOP"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "BACKLINE_DPS",
+   "FLANK"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "895": {
+  "championKey": 895,
+  "id": "Nilah",
+  "name": "Nilah",
+  "subclass": "Skirmisher",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "897": {
+  "championKey": 897,
+  "id": "KSante",
+  "name": "K'Sante",
+  "subclass": "Warden",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "BOTH",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "HARD",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": true,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "901": {
+  "championKey": 901,
+  "id": "Smolder",
+  "name": "Smolder",
+  "subclass": "Marksman",
+  "positions": [
+   "ADC"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "LATE",
+  "hypercarry": true,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "902": {
+  "championKey": 902,
+  "id": "Milio",
+  "name": "Milio",
+  "subclass": "Enchanter",
+  "positions": [
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "PEEL"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": true
+ },
+ "904": {
+  "championKey": 904,
+  "id": "Zaahen",
+  "name": "Zaahen",
+  "subclass": "Skirmisher",
+  "positions": [
+   "TOP"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "BACKLINE_DPS"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "910": {
+  "championKey": 910,
+  "id": "Hwei",
+  "name": "Hwei",
+  "subclass": "Artillery",
+  "positions": [
+   "MID",
+   "SUPPORT"
+  ],
+  "damageType": "AP",
+  "teamfightRoles": [
+   "POKE"
+  ],
+  "cc": {
+   "type": "SOFT",
+   "severity": 1
+  },
+  "scaling": "LATE",
+  "hypercarry": false,
+  "range": "RANGED",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ },
+ "950": {
+  "championKey": 950,
+  "id": "Naafiri",
+  "name": "Naafiri",
+  "subclass": "Assassin",
+  "positions": [
+   "MID",
+   "JUNGLE"
+  ],
+  "damageType": "AD",
+  "teamfightRoles": [
+   "FLANK",
+   "DIVE"
+  ],
+  "cc": {
+   "type": "NONE",
+   "severity": 0
+  },
+  "scaling": "MID",
+  "hypercarry": false,
+  "range": "MELEE",
+  "isFrontline": false,
+  "isEngage": false,
+  "isPeel": false
+ }
+}

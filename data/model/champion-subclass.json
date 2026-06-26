@@ -1,0 +1,1083 @@
+{
+  "Aatrox": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Ahri": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Akali": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID",
+      "TOP"
+    ]
+  },
+  "Akshan": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Alistar": {
+    "subclass": "Vanguard",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Ambessa": {
+    "subclass": "Diver",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Amumu": {
+    "subclass": "Vanguard",
+    "positions": [
+      "JUNGLE",
+      "SUPPORT"
+    ]
+  },
+  "Anivia": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Annie": {
+    "subclass": "Burst",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "Aphelios": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Ashe": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC",
+      "SUPPORT"
+    ]
+  },
+  "AurelionSol": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Aurora": {
+    "subclass": "Burst",
+    "positions": [
+      "MID",
+      "TOP"
+    ]
+  },
+  "Azir": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Bard": {
+    "subclass": "Catcher",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Belveth": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Blitzcrank": {
+    "subclass": "Catcher",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Brand": {
+    "subclass": "Burst",
+    "positions": [
+      "SUPPORT",
+      "MID"
+    ]
+  },
+  "Braum": {
+    "subclass": "Warden",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Briar": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Caitlyn": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Camille": {
+    "subclass": "Diver",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Cassiopeia": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Chogath": {
+    "subclass": "Battlemage",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Corki": {
+    "subclass": "Marksman",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Darius": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Diana": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE",
+      "MID"
+    ]
+  },
+  "DrMundo": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Draven": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Ekko": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID",
+      "JUNGLE"
+    ]
+  },
+  "Elise": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Evelynn": {
+    "subclass": "Assassin",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Ezreal": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Fiddlesticks": {
+    "subclass": "Catcher",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Fiora": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Fizz": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Galio": {
+    "subclass": "Warden",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "Gangplank": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Garen": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Gnar": {
+    "subclass": "Vanguard",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Gragas": {
+    "subclass": "Vanguard",
+    "positions": [
+      "JUNGLE",
+      "TOP"
+    ]
+  },
+  "Graves": {
+    "subclass": "Marksman",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Gwen": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Hecarim": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Heimerdinger": {
+    "subclass": "Artillery",
+    "positions": [
+      "TOP",
+      "MID"
+    ]
+  },
+  "Hwei": {
+    "subclass": "Artillery",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "Illaoi": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Irelia": {
+    "subclass": "Diver",
+    "positions": [
+      "TOP",
+      "MID"
+    ]
+  },
+  "Ivern": {
+    "subclass": "Catcher",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Janna": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "JarvanIV": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Jax": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP",
+      "JUNGLE"
+    ]
+  },
+  "Jayce": {
+    "subclass": "Artillery",
+    "positions": [
+      "TOP",
+      "MID"
+    ]
+  },
+  "Jhin": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Jinx": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "KSante": {
+    "subclass": "Warden",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Kaisa": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Kalista": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Karma": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT",
+      "MID"
+    ]
+  },
+  "Karthus": {
+    "subclass": "Battlemage",
+    "positions": [
+      "JUNGLE",
+      "MID"
+    ]
+  },
+  "Kassadin": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Katarina": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Kayle": {
+    "subclass": "Marksman",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Kayn": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Kennen": {
+    "subclass": "Burst",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Khazix": {
+    "subclass": "Assassin",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Kindred": {
+    "subclass": "Marksman",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Kled": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "KogMaw": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Leblanc": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "LeeSin": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Leona": {
+    "subclass": "Vanguard",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Lillia": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Lissandra": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Locke": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Lucian": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Lulu": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Lux": {
+    "subclass": "Burst",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "Malphite": {
+    "subclass": "Vanguard",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Malzahar": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Maokai": {
+    "subclass": "Vanguard",
+    "positions": [
+      "SUPPORT",
+      "TOP"
+    ]
+  },
+  "MasterYi": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Mel": {
+    "subclass": "Artillery",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "Milio": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "MissFortune": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "MonkeyKing": {
+    "subclass": "Diver",
+    "positions": [
+      "TOP",
+      "JUNGLE"
+    ]
+  },
+  "Mordekaiser": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Morgana": {
+    "subclass": "Catcher",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Naafiri": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID",
+      "JUNGLE"
+    ]
+  },
+  "Nami": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Nasus": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Nautilus": {
+    "subclass": "Vanguard",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Neeko": {
+    "subclass": "Burst",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "Nidalee": {
+    "subclass": "Artillery",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Nilah": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Nocturne": {
+    "subclass": "Assassin",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Nunu": {
+    "subclass": "Vanguard",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Olaf": {
+    "subclass": "Diver",
+    "positions": [
+      "TOP",
+      "JUNGLE"
+    ]
+  },
+  "Orianna": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Ornn": {
+    "subclass": "Vanguard",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Pantheon": {
+    "subclass": "Diver",
+    "positions": [
+      "SUPPORT",
+      "TOP"
+    ]
+  },
+  "Poppy": {
+    "subclass": "Warden",
+    "positions": [
+      "TOP",
+      "JUNGLE"
+    ]
+  },
+  "Pyke": {
+    "subclass": "Catcher",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Qiyana": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Quinn": {
+    "subclass": "Marksman",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Rakan": {
+    "subclass": "Catcher",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Rammus": {
+    "subclass": "Vanguard",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "RekSai": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Rell": {
+    "subclass": "Vanguard",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Renata": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Renekton": {
+    "subclass": "Diver",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Rengar": {
+    "subclass": "Assassin",
+    "positions": [
+      "JUNGLE",
+      "TOP"
+    ]
+  },
+  "Riven": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Rumble": {
+    "subclass": "Battlemage",
+    "positions": [
+      "TOP",
+      "JUNGLE"
+    ]
+  },
+  "Ryze": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Samira": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Sejuani": {
+    "subclass": "Vanguard",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Senna": {
+    "subclass": "Marksman",
+    "positions": [
+      "SUPPORT",
+      "ADC"
+    ]
+  },
+  "Seraphine": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT",
+      "MID"
+    ]
+  },
+  "Sett": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Shaco": {
+    "subclass": "Assassin",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Shen": {
+    "subclass": "Warden",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Shyvana": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Singed": {
+    "subclass": "Battlemage",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Sion": {
+    "subclass": "Vanguard",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Sivir": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Skarner": {
+    "subclass": "Vanguard",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Smolder": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Sona": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Soraka": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Swain": {
+    "subclass": "Battlemage",
+    "positions": [
+      "SUPPORT",
+      "MID"
+    ]
+  },
+  "Sylas": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Syndra": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "TahmKench": {
+    "subclass": "Warden",
+    "positions": [
+      "SUPPORT",
+      "TOP"
+    ]
+  },
+  "Taliyah": {
+    "subclass": "Battlemage",
+    "positions": [
+      "JUNGLE",
+      "MID"
+    ]
+  },
+  "Talon": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Taric": {
+    "subclass": "Warden",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Teemo": {
+    "subclass": "Marksman",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Thresh": {
+    "subclass": "Catcher",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Tristana": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Trundle": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP",
+      "JUNGLE"
+    ]
+  },
+  "Tryndamere": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "TwistedFate": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Twitch": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC",
+      "JUNGLE"
+    ]
+  },
+  "Udyr": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Urgot": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Varus": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Vayne": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC",
+      "TOP"
+    ]
+  },
+  "Veigar": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Velkoz": {
+    "subclass": "Artillery",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "Vex": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Vi": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Viego": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Viktor": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Vladimir": {
+    "subclass": "Battlemage",
+    "positions": [
+      "MID",
+      "TOP"
+    ]
+  },
+  "Volibear": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "JUNGLE",
+      "TOP"
+    ]
+  },
+  "Warwick": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Xayah": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Xerath": {
+    "subclass": "Artillery",
+    "positions": [
+      "MID",
+      "SUPPORT"
+    ]
+  },
+  "XinZhao": {
+    "subclass": "Diver",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Yasuo": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "MID",
+      "TOP"
+    ]
+  },
+  "Yone": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "MID",
+      "TOP"
+    ]
+  },
+  "Yorick": {
+    "subclass": "Juggernaut",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Yunara": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Yuumi": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Zaahen": {
+    "subclass": "Skirmisher",
+    "positions": [
+      "TOP"
+    ]
+  },
+  "Zac": {
+    "subclass": "Vanguard",
+    "positions": [
+      "JUNGLE"
+    ]
+  },
+  "Zed": {
+    "subclass": "Assassin",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Zeri": {
+    "subclass": "Marksman",
+    "positions": [
+      "ADC"
+    ]
+  },
+  "Ziggs": {
+    "subclass": "Artillery",
+    "positions": [
+      "MID",
+      "ADC"
+    ]
+  },
+  "Zilean": {
+    "subclass": "Enchanter",
+    "positions": [
+      "SUPPORT"
+    ]
+  },
+  "Zoe": {
+    "subclass": "Burst",
+    "positions": [
+      "MID"
+    ]
+  },
+  "Zyra": {
+    "subclass": "Catcher",
+    "positions": [
+      "SUPPORT"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rift-bg: #0a0e14;
+  --color-rift-panel: #121821;
+  --color-rift-border: #1f2a37;
+  --color-blue-side: #2b6cb0;
+  --color-red-side: #c53030;
+}
+
+html,
+body {
+  background: var(--color-rift-bg);
+  color: #e6edf3;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
