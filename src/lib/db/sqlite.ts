@@ -27,15 +27,8 @@ function migrate(d: Database.Database) {
       json       TEXT NOT NULL
     );
     CREATE TABLE IF NOT EXISTS team (
-      id   TEXT PRIMARY KEY,
+      id   TEXT PRIMARY KEY,   -- 'config' = TeamConfig, 'pools' = PlayerPool[]
       json TEXT NOT NULL
-    );
-    CREATE TABLE IF NOT EXISTS player_pool (
-      puuid      TEXT NOT NULL,
-      patch      TEXT NOT NULL,
-      fetched_at INTEGER NOT NULL,
-      json       TEXT NOT NULL,
-      PRIMARY KEY (puuid, patch)
     );
   `);
 }
