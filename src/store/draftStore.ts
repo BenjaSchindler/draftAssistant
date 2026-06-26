@@ -2,7 +2,19 @@ import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import type { Position, Side } from "@/lib/types";
 import { POSITIONS } from "@/lib/types";
+import type { Archetype } from "@/lib/engine/types";
 import { DRAFT_SEQUENCE, SEQUENCE_LENGTH } from "@/lib/draft-sequence";
+
+/** The user's team-comp game plan: a specific archetype, "AUTO" (follow the
+ *  engine's suggestion), or "OFF" (don't influence suggestions). */
+export type CompPlan = Archetype | "AUTO" | "OFF";
+
+/** A champion we're planning the draft around (the game plan's win condition),
+ *  kept by DDragon id so it reconciles against picks/bans. */
+export interface PinnedAnchor {
+  championId: string;
+  role: Position | null;
+}
 
 // Safe on the server (no localStorage there); the board rehydrates on mount.
 const noopStorage = {
@@ -23,6 +35,12 @@ export type Target =
   | { kind: "pick"; side: Side; role: Position }
   | { kind: "ban"; side: Side; index: number };
 
+/** A champion previewed on the on-clock slot, awaiting Lock In (Sequence mode). */
+export interface PendingHover {
+  championId: string;
+  role?: Position; // for pick steps: which open role the hover targets
+}
+
 interface HistoryEntry {
   target: Target;
   prevId: string | null;
@@ -38,19 +56,35 @@ export interface DraftState {
   picks: Record<Side, PickSlotState[]>;
   bans: Record<Side, (string | null)[]>;
   activeRole: Position | null; // user override for the suggestion target
+  preferredComp: CompPlan; // team-comp game plan biasing the suggestion score
+  pinnedAnchor: PinnedAnchor | null; // the win-condition pick we're planning around
   history: HistoryEntry[];
+  pending: PendingHover | null; // champ hovered on the on-clock slot, awaiting Lock In
 
   setMode: (mode: Mode) => void;
   setAdvisingSide: (side: Side) => void;
   setActiveRole: (role: Position | null) => void;
+  setPreferredComp: (pref: CompPlan) => void;
+  /** Pin (or replace) the win-condition champion we're drafting toward. */
+  pinAnchor: (championId: string, role: Position | null) => void;
+  clearPinnedAnchor: () => void;
 
   /** Assign to an explicit slot (Free mode / manual correction). No auto-advance. */
   setPick: (side: Side, role: Position, championId: string | null) => void;
   setBan: (side: Side, index: number, championId: string | null) => void;
 
-  /** Fast path: place a champion at the on-clock target and advance (Sequence),
-   *  or at the advising side's effective role (Free). Used by picker + suggestions. */
-  place: (championId: string) => void;
+  /** Fast path: place a champion at the on-clock target and advance (Sequence).
+   *  For a pick step, an explicit `role` overrides which slot is filled — the
+   *  pick-order within a side is flexible, so suggestions/clicks choose the role.
+   *  Used by picker + suggestions. */
+  place: (championId: string, role?: Position) => void;
+
+  /** Sequence mode: preview a champion on the on-clock slot without committing. */
+  hover: (championId: string, role?: Position) => void;
+  /** Cancel the current hover preview. */
+  clearHover: () => void;
+  /** Commit the hovered champion to the on-clock slot and pass the turn. */
+  lockIn: () => void;
 
   undo: () => void;
   reset: () => void;
@@ -77,11 +111,18 @@ export const useDraftStore = create<DraftState>()(
   picks: { blue: emptyPicks(), red: emptyPicks() },
   bans: { blue: emptyBans(), red: emptyBans() },
   activeRole: null,
+  preferredComp: "AUTO",
+  pinnedAnchor: null,
   history: [],
+  pending: null,
 
-  setMode: (mode) => set({ mode }),
+  setMode: (mode) => set({ mode, pending: null }),
   setAdvisingSide: (side) => set({ advisingSide: side }),
   setActiveRole: (role) => set({ activeRole: role }),
+  setPreferredComp: (pref) => set({ preferredComp: pref }),
+  pinAnchor: (championId, role) =>
+    set({ pinnedAnchor: { championId, role } }),
+  clearPinnedAnchor: () => set({ pinnedAnchor: null }),
 
   setPick: (side, role, championId) =>
     set((s) => {
@@ -113,41 +154,34 @@ export const useDraftStore = create<DraftState>()(
       };
     }),
 
-  place: (championId) =>
+  place: (championId, role) =>
     set((s) => {
-      const target = onClockTarget(s);
+      const base = onClockTarget(s);
+      if (!base) return s;
+      // For pick steps, let the caller pick which of our roles to fill (flexible
+      // pick-order); otherwise fall back to the on-clock default.
+      const target: Target =
+        role && base.kind === "pick"
+          ? { kind: "pick", side: base.side, role }
+          : base;
+      return commitAdvance(s, target, championId);
+    }),
+
+  hover: (championId, role) =>
+    set((s) => {
+      // Only meaningful during an active draft step; Free mode commits directly.
+      if (!selectCurrentStep(s)) return s;
+      return { pending: { championId, role } };
+    }),
+
+  clearHover: () => set({ pending: null }),
+
+  lockIn: () =>
+    set((s) => {
+      if (!s.pending) return s;
+      const target = pendingTarget(s);
       if (!target) return s;
-      const prevStep = s.sequenceStep;
-      const advancing =
-        s.mode === "sequence" && s.sequenceStep < SEQUENCE_LENGTH;
-
-      if (target.kind === "ban") {
-        const prevId = s.bans[target.side][target.index] ?? null;
-        return {
-          bans: {
-            ...s.bans,
-            [target.side]: s.bans[target.side].map((b, i) =>
-              i === target.index ? championId : b,
-            ),
-          },
-          sequenceStep: advancing ? s.sequenceStep + 1 : s.sequenceStep,
-          history: [...s.history, { target, prevId, prevStep }],
-        };
-      }
-
-      const prevId =
-        s.picks[target.side].find((p) => p.role === target.role)?.championId ??
-        null;
-      return {
-        picks: {
-          ...s.picks,
-          [target.side]: s.picks[target.side].map((p) =>
-            p.role === target.role ? { ...p, championId } : p,
-          ),
-        },
-        sequenceStep: advancing ? s.sequenceStep + 1 : s.sequenceStep,
-        history: [...s.history, { target, prevId, prevStep }],
-      };
+      return commitAdvance(s, target, s.pending.championId);
     }),
 
   undo: () =>
@@ -159,6 +193,7 @@ export const useDraftStore = create<DraftState>()(
         const { side, index } = entry.target;
         return {
           history,
+          pending: null,
           sequenceStep: entry.prevStep,
           bans: {
             ...s.bans,
@@ -171,6 +206,7 @@ export const useDraftStore = create<DraftState>()(
       const { side, role } = entry.target;
       return {
         history,
+        pending: null,
         sequenceStep: entry.prevStep,
         picks: {
           ...s.picks,
@@ -185,7 +221,9 @@ export const useDraftStore = create<DraftState>()(
     set((s) => ({
       sequenceStep: 0,
       activeRole: null,
+      pinnedAnchor: null,
       history: [],
+      pending: null,
       picks: {
         blue: emptyPicks().map((p, i) => ({
           ...p,
@@ -220,6 +258,8 @@ export const useDraftStore = create<DraftState>()(
         bans: s.bans,
         sequenceStep: s.sequenceStep,
         activeRole: s.activeRole,
+        preferredComp: s.preferredComp,
+        pinnedAnchor: s.pinnedAnchor,
       }),
       skipHydration: true,
     },
@@ -258,6 +298,69 @@ export function onClockTarget(s: DraftState): Target | null {
   return { kind: "pick", side: step.side, role };
 }
 
+/** Where the current hover would land if locked in (null when nothing is pending). */
+export function pendingTarget(s: DraftState): Target | null {
+  if (!s.pending) return null;
+  const step = selectCurrentStep(s);
+  if (!step) return null;
+  if (step.type === "ban") {
+    return { kind: "ban", side: step.side, index: firstEmptyBanIndex(s, step.side) };
+  }
+  const wanted = s.pending.role;
+  const role =
+    (wanted &&
+    s.picks[step.side].find((p) => p.role === wanted)?.championId === null
+      ? wanted
+      : firstEmptyRole(s, step.side)) ?? POSITIONS[0];
+  return { kind: "pick", side: step.side, role };
+}
+
+/** True when it's our team's turn to pick (always true in Free mode). */
+export function selectIsOurPickTurn(s: DraftState): boolean {
+  if (s.mode !== "sequence") return true;
+  const oc = onClockTarget(s);
+  return oc?.kind === "pick" && oc.side === s.advisingSide;
+}
+
+/** Commit a champion to a slot: records history, advances the sequence, and
+ *  clears any pending hover. Shared by place() and lockIn(). */
+function commitAdvance(
+  s: DraftState,
+  target: Target,
+  championId: string,
+): Partial<DraftState> {
+  const prevStep = s.sequenceStep;
+  const advancing = s.mode === "sequence" && s.sequenceStep < SEQUENCE_LENGTH;
+  const sequenceStep = advancing ? s.sequenceStep + 1 : s.sequenceStep;
+  if (target.kind === "ban") {
+    const prevId = s.bans[target.side][target.index] ?? null;
+    return {
+      bans: {
+        ...s.bans,
+        [target.side]: s.bans[target.side].map((b, i) =>
+          i === target.index ? championId : b,
+        ),
+      },
+      sequenceStep,
+      history: [...s.history, { target, prevId, prevStep }],
+      pending: null,
+    };
+  }
+  const prevId =
+    s.picks[target.side].find((p) => p.role === target.role)?.championId ?? null;
+  return {
+    picks: {
+      ...s.picks,
+      [target.side]: s.picks[target.side].map((p) =>
+        p.role === target.role ? { ...p, championId } : p,
+      ),
+    },
+    sequenceStep,
+    history: [...s.history, { target, prevId, prevStep }],
+    pending: null,
+  };
+}
+
 export function enemySide(s: DraftState): Side {
   return s.advisingSide === "blue" ? "red" : "blue";
 }
@@ -265,6 +368,26 @@ export function enemySide(s: DraftState): Side {
 /** The role we show suggestions for: user override, else our next empty slot. */
 export function selectEffectiveRole(s: DraftState): Position | null {
   return s.activeRole ?? firstEmptyRole(s, s.advisingSide);
+}
+
+/** Our still-empty roles, in board order. */
+export function ourOpenRoles(
+  picks: Record<Side, PickSlotState[]>,
+  side: Side,
+): Position[] {
+  return picks[side].filter((p) => p.championId === null).map((p) => p.role);
+}
+
+/** Roles to rank suggestions for: a focused role (if the user clicked one and
+ *  it's still empty), else ALL our open roles (flexible pick-order). */
+export function suggestionRoles(
+  picks: Record<Side, PickSlotState[]>,
+  side: Side,
+  activeRole: Position | null,
+): Position[] {
+  const open = ourOpenRoles(picks, side);
+  if (activeRole && open.includes(activeRole)) return [activeRole];
+  return open;
 }
 
 export function selectKnownEnemyCount(s: DraftState): number {

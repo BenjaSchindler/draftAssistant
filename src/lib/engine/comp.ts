@@ -2,11 +2,12 @@ import type {
   AttributeTable,
   ChampionAttributes,
   DamageType,
+  Position,
 } from "@/lib/types";
-import type { Archetype, ArchetypeResult, TeamVector } from "./types";
+import type { AnchorPlan, Archetype, ArchetypeResult, TeamVector } from "./types";
 import { ARCHETYPES } from "./types";
-import { ARCHETYPE_LABEL, RPS, SUBCLASS_AFFINITY } from "./weights";
-import { CLAMP } from "./weights";
+import { ARCHETYPE_LABEL, ARCHETYPE_SHORT, RPS, SUBCLASS_AFFINITY } from "./weights";
+import { CLAMP, TARGET_K } from "./weights";
 
 const CARRY_SUBCLASSES = new Set([
   "Marksman",
@@ -166,6 +167,144 @@ export function compNeed(
   }
 
   return { bonus: Math.min(CLAMP.comp, Math.max(0, bonus)), reasons };
+}
+
+/** The "suggested comp": which archetype to aim for given the draft so far.
+ *  Counters the enemy's read when known (via the RPS matrix, nudged toward the
+ *  comp we're already building), otherwise leans into our emerging identity.
+ *  Returns null when there's no meaningful signal yet (early blind pick). */
+export function recommendArchetype(
+  ourArch: ArchetypeResult,
+  enemyArch: ArchetypeResult | null,
+  vector: TeamVector,
+): { archetype: Archetype | null; reason: string | null } {
+  const ourMax = Math.max(0, ...ARCHETYPES.map((a) => ourArch.scores[a]));
+  const lean = (a: Archetype) => (ourMax > 0 ? ourArch.scores[a] / ourMax : 0);
+
+  if (enemyArch) {
+    // Best RPS counter to the enemy's primary, tie-broken toward what we have.
+    let best = ARCHETYPES[0];
+    let bestScore = -Infinity;
+    for (const a of ARCHETYPES) {
+      const s = RPS[a][enemyArch.primary] + 0.5 * lean(a);
+      if (s > bestScore) {
+        bestScore = s;
+        best = a;
+      }
+    }
+    const reason =
+      RPS[best][enemyArch.primary] > 0.15
+        ? `Counters enemy ${ARCHETYPE_LABEL[enemyArch.primary]}`
+        : `Holds up into enemy ${ARCHETYPE_LABEL[enemyArch.primary]}`;
+    return { archetype: best, reason };
+  }
+
+  // No enemy read yet — suggest our emerging identity once it has taken shape.
+  if (vector.size >= 2 && ourMax > 0) {
+    return {
+      archetype: ourArch.primary,
+      reason: `Leaning into your ${ARCHETYPE_LABEL[ourArch.primary]}`,
+    };
+  }
+  return { archetype: null, reason: null };
+}
+
+/** The archetypes that beat `enemy` on the RPS matrix, strongest first
+ *  (favorability ≥ 0.15), capped to `max`. This is the "their comp → go X or Y"
+ *  advice. Every archetype has at least one counter, so the result is non-empty. */
+export function counterArchetypes(enemy: Archetype, max = 2): Archetype[] {
+  return ARCHETYPES.filter((a) => RPS[a][enemy] >= 0.15)
+    .sort((x, y) => RPS[y][enemy] - RPS[x][enemy])
+    .slice(0, max);
+}
+
+/** Marginal value of `cand` toward a chosen game-plan archetype (the `T_target`
+ *  term): the candidate's subclass→archetype affinity, scaled and clamped. */
+export function targetFit(
+  cand: ChampionAttributes,
+  target: Archetype | null,
+): { bonus: number; reason: string | null } {
+  if (!target) return { bonus: 0, reason: null };
+  const aff = SUBCLASS_AFFINITY[cand.subclass]?.[target] ?? 0;
+  if (aff <= 0) return { bonus: 0, reason: null };
+  return {
+    bonus: Math.min(CLAMP.target, aff * TARGET_K),
+    reason: `Fits the ${ARCHETYPE_SHORT[target]} game plan`,
+  };
+}
+
+/** Per-archetype "win condition": the kit that defines the plan, and a label.
+ *  Used to pick the anchor champion the draft should be built around. */
+const ANCHOR: Record<
+  Archetype,
+  { label: string; pred: (a: ChampionAttributes) => boolean }
+> = {
+  ENGAGE: {
+    label: "Engage / fight-starter",
+    pred: (a) => a.isEngage || a.subclass === "Vanguard",
+  },
+  PROTECT: { label: "Hypercarry to protect", pred: (a) => a.hypercarry },
+  POKE: {
+    label: "Poke / siege threat",
+    pred: (a) =>
+      a.teamfightRoles.includes("POKE") ||
+      a.subclass === "Artillery" ||
+      a.subclass === "Battlemage",
+  },
+  PICK: {
+    label: "Pick / catch threat",
+    pred: (a) =>
+      a.subclass === "Catcher" ||
+      a.subclass === "Assassin" ||
+      a.teamfightRoles.includes("CATCH"),
+  },
+  SPLIT: {
+    label: "Split-push threat",
+    pred: (a) => a.subclass === "Skirmisher" || a.subclass === "Juggernaut",
+  },
+};
+
+/** The win-condition pick for a chosen game plan: the best still-available
+ *  champion that embodies the archetype (across the scored candidates), the role
+ *  to play it in, and backups. If we've already locked a champion that fulfils the
+ *  plan it's reported as `secured`. `scored` must be sorted best-first. */
+export function selectAnchor(
+  archetype: Archetype,
+  scored: { championKey: number; position: Position; display: number }[],
+  ourPicks: { championKey: number; position?: Position | null }[],
+  attrs: AttributeTable,
+): AnchorPlan {
+  const { label, pred } = ANCHOR[archetype];
+  const has = (key: number) => {
+    const a = attrs[String(key)];
+    return !!a && pred(a);
+  };
+
+  const qualifying = scored.filter((c) => has(c.championKey));
+  const backup = (c: { championKey: number; position: Position }) => ({
+    championKey: c.championKey,
+    role: c.position,
+  });
+  const secured = ourPicks.find((p) => has(p.championKey));
+  if (secured) {
+    return {
+      archetype,
+      label,
+      role: secured.position ?? null,
+      primary: secured.championKey,
+      alternatives: qualifying.slice(0, 3).map(backup),
+      secured: true,
+    };
+  }
+  const primary = qualifying[0] ?? null;
+  return {
+    archetype,
+    label,
+    role: primary?.position ?? null,
+    primary: primary?.championKey ?? null,
+    alternatives: qualifying.slice(1, 4).map(backup),
+    secured: false,
+  };
 }
 
 /** Gaps in our current (partial) comp — for the UI status panel. */

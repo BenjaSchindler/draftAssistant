@@ -52,7 +52,7 @@ export default function MetaPage() {
   }
 
   return (
-    <main className="mx-auto max-w-4xl p-6">
+    <main className="min-h-0 w-full flex-1 overflow-y-auto"><div className="mx-auto max-w-4xl p-6">
       <div className="mb-3 flex items-center justify-between">
         <h1 className="text-xl font-bold">Meta tier list</h1>
         <span className="text-xs text-neutral-500">
@@ -104,6 +104,7 @@ export default function MetaPage() {
           onClose={() => setSelected(null)}
         />
       )}
+      </div>
     </main>
   );
 }

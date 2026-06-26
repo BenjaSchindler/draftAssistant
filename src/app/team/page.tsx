@@ -92,7 +92,7 @@ export default function TeamPage() {
   }
 
   return (
-    <main className="mx-auto max-w-4xl p-6">
+    <main className="min-h-0 w-full flex-1 overflow-y-auto"><div className="mx-auto max-w-4xl p-6">
       <h1 className="mb-1 text-xl font-bold">Team setup</h1>
       <p className="mb-4 text-sm text-neutral-400">
         Enter each player&apos;s Riot ID. We pull champion pools (mastery + rank)
@@ -176,6 +176,7 @@ export default function TeamPage() {
         {pools?.map((pool) => (
           <PoolCard key={pool.role} pool={pool} />
         ))}
+      </div>
       </div>
     </main>
   );

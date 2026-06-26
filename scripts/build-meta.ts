@@ -78,7 +78,7 @@ async function main() {
       const res = await callOpggTool(client, "lol_list_lane_meta_champions", {
         position: opggPos,
         desired_output_fields: [
-          `data.positions.${opggPos}[].{champion,win_rate,pick_rate,ban_rate,role_rate,kda,tier,rank}`,
+          `data.positions.${opggPos}[].{champion,win_rate,pick_rate,ban_rate,role_rate,kda,tier,rank,rank_prev,rank_prev_patch}`,
         ],
       });
       if (!res.text) {

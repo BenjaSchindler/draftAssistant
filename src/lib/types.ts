@@ -63,6 +63,10 @@ export interface LaneMetaEntry {
   kda: number;
   tier: number;
   rank: number;
+  /** Rank in the previous data window / previous patch (for trend badges).
+   *  Optional — populated by build:meta; absent in older snapshots. */
+  rankPrev?: number;
+  rankPrevPatch?: number;
 }
 
 /** Candidate champion's win rate INTO an opponent (both at `position`). */

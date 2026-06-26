@@ -13,7 +13,9 @@ Legends. It combines three things:
 During champ select you fill a **manual draft board** (bans + both teams' picks) and
 the **suggestion panel updates live**: safe blind picks early, then counters and
 comp-fillers as picks come in — always restricted to champions you play, with an
-explainable "why" for every suggestion.
+explainable "why" for every suggestion. The pick-order is **flexible**: at each of your
+turns it ranks champions across *all* your open roles and tells you which role to
+commit now (e.g. take a safe support/jungle blind, save top for a counter-pick).
 
 > **Why manual input?** A browser cannot read the live League client (the LCU API
 > needs lockfile auth + a self-signed cert and is localhost-only), and Riot's
@@ -62,7 +64,10 @@ flowchart TD
 
 The **scoring engine** is deterministic (no LLM): for each candidate champion it
 scores `base meta WR + matchup vs enemies + synergy with allies + comp-need +
-blind-safety`, gated by how well the assigned player plays it, then ranks. See
+blind-safety + pick-order timing`, gated by how well the assigned player plays it,
+then ranks. It scores **all of your open roles at once**, so it tells you *which* role
+to commit now — flexible/safe roles early, counter-heavy roles like top saved for a
+counter-pick — rather than always filling top first. See
 [`docs/ENGINE.md`](docs/ENGINE.md).
 
 ---

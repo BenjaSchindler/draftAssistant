@@ -102,6 +102,8 @@ export function extractLaneMeta(
       kda: num(row.kda),
       tier: num(row.tier, 5),
       rank: num(row.rank, 999),
+      rankPrev: num(row.rank_prev, 0) || undefined,
+      rankPrevPatch: num(row.rank_prev_patch, 0) || undefined,
     });
   }
   return { entries, unmatched };
